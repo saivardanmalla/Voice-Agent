@@ -1,0 +1,6 @@
+{
+  "name": "RVIT AI Voice Attendance Notification System",
+  "description": "Enterprise college attendance management and automated one-way AI voice notification dashboard for RVIT College.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
